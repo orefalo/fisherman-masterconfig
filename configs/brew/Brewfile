@@ -15,12 +15,13 @@ tap "matthart1983/tap", trusted: true
 tap "mfsoft-dev/tap", trusted: { casks: ["mfcommander"] }
 tap "mrrockysl/muro", "https://github.com/MrRockySL/homebrew-muro"
 tap "onizuka893/tap", "https://github.com/Onizuka893/homebrew-tap", trusted: { casks: ["lazymqtt"] }
-tap "orneryd/nornicdb"
+tap "orneryd/nornicdb", trusted: { formulae: ["nornicdb"] }
 tap "ricardodantas/tap"
 tap "robscott/tap", trusted: true
 tap "robworks-code/tap"
+tap "scarce/taps"
 tap "sdenike/tap", trusted: { casks: ["textmate-revived"] }
-tap "tuguidragos/tap"
+tap "tuguidragos/tap", trusted: { casks: ["peel"] }
 tap "vitobotta/tap", trusted: true
 tap "wouterdebie/tap", trusted: { casks: ["davit"] }
 tap "yutat23/tap", trusted: true
@@ -103,6 +104,8 @@ brew "fx"
 brew "fzf"
 # Fast, simple fuzzy text selector with an advanced scoring algorithm
 brew "fzy"
+# GitHub command-line tool
+brew "gh"
 # Distributed revision control system
 brew "git"
 # Syntax-highlighting pager for git and diff output
@@ -123,6 +126,8 @@ brew "gops"
 brew "gping"
 # Command-line tool for generating regular expressions
 brew "grex"
+# Command-line interface for Hetzner Cloud
+brew "hcloud"
 # Kubernetes package manager
 brew "helm"
 # Command-line hex viewer
@@ -263,14 +268,14 @@ brew "ericschmar/tap/moribito", trusted: true
 brew "hashicorp/tap/terraform"
 # Real-time network diagnostics in your terminal — zero config, instant visibility
 brew "matthart1983/tap/netwatch", trusted: true
-# Graph, vector, and historical truth in one database
-brew "orneryd/nornicdb/nornicdb", trusted: true
 # Terminal-based automated file organizer inspired by Hazel
 brew "ricardodantas/tap/hazelnut", trusted: true
 # kube-capacity provides an overview of the resource requests, limits, and utilization in a Kubernetes cluster
 brew "robscott/tap/kube-capacity"
 # Dynamic CLI + TUI for managing Claude Code MCP servers, plugins, and per-project overrides
 brew "robworks-code/tap/ccmcp", trusted: true
+# Agent orchestration, designed for Rex
+brew "scarce/taps/axel", trusted: true
 # This is a CLI tool to quickly create and manage Kubernetes clusters in Hetzner Cloud using the lightweight Kubernetes distribution k3s from Rancher.
 brew "vitobotta/tap/hetzner_k3s"
 # CLI/TUI for listing listening TCP/UDP ports
@@ -302,6 +307,7 @@ cask "droppy"
 # Web browser
 cask "firefox"
 cask "font-fuggles"
+cask "font-jetbrains-mono-nerd-font"
 cask "font-meslo-lg-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
@@ -329,18 +335,14 @@ cask "mrrockysl/muro/muro", trusted: true
 cask "neo-network-utility"
 # Light-weight native SoundCloud app
 cask "lerboe/tap/nuage", trusted: true
-# Keyboard configurator for NuPhy devices
-cask "nuphyio"
-# LLM server built on MLX
-cask "osaurus"
 # PDF reader, editor and annotator
 cask "pdf-expert"
-# App uninstaller and disk space cleaner, with system tweaks and Terminal setup
-cask "tuguidragos/tap/peel", trusted: true
-# Offline Music Player
-cask "petrichor"
+# App uninstaller and disk space cleaner
+cask "peel"
 # Colour picker for colours onscreen
 cask "pika"
+# Command-line shell and scripting language
+cask "powershell@preview"
 # Kubernetes and container management on the desktop
 cask "rancher"
 # Screen recorder and editor
@@ -361,8 +363,6 @@ cask "spotify"
 cask "steam"
 # Customise mouse buttons, wheels and cursor speed
 cask "steermouse"
-# Subtitle editor
-cask "subtitle-edit"
 # Application for inspecting installer packages
 cask "suspicious-package"
 # Sync and backup service to Synology NAS drives
@@ -388,7 +388,7 @@ cask "visual-studio-code"
 # Native desktop client for WhatsApp
 cask "whatsapp"
 # OpenJDK distribution from Azul
-cask "zulu@17"
+cask "zulu"
 vscode "alefragnani.numbered-bookmarks"
 vscode "anthropic.claude-code"
 vscode "bradlc.vscode-tailwindcss"
