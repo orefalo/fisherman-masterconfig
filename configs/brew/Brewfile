@@ -1,29 +1,23 @@
 tap "1architect/macspace"
-tap "ad-repo/nullplayer", trusted: { casks: ["nullplayer"] }
 tap "alielsokary/tap", trusted: { casks: ["caskhub"] }
 tap "angristan/tap"
 tap "blendle/blendle", trusted: true
 tap "crmne/tap"
 tap "dldash/core", trusted: true
 tap "ericschmar/tap"
+tap "frigadehq/yogurt"
 tap "getanteon/tap", "https://github.com/getanteon/homebrew-tap.git", trusted: true
-tap "hashicorp/tap", trusted: true
 tap "lerboe/tap", "https://github.com/lerboe/homebrew-tap.git", trusted: true
-tap "lovach/lunavect", "https://github.com/lovach/Lunavect", trusted: { casks: ["lunavect"] }
+tap "libracoder/kiri"
 tap "matlegault/lumae"
 tap "matthart1983/tap", trusted: true
-tap "mfsoft-dev/tap", trusted: { casks: ["mfcommander"] }
 tap "mrrockysl/muro", "https://github.com/MrRockySL/homebrew-muro"
-tap "onizuka893/tap", "https://github.com/Onizuka893/homebrew-tap", trusted: { casks: ["lazymqtt"] }
 tap "orneryd/nornicdb", trusted: { formulae: ["nornicdb"] }
+tap "pietz/wicket"
 tap "ricardodantas/tap"
 tap "robscott/tap", trusted: true
-tap "robworks-code/tap"
-tap "scarce/taps"
-tap "sdenike/tap", trusted: { casks: ["textmate-revived"] }
 tap "tuguidragos/tap", trusted: { casks: ["peel"] }
 tap "vitobotta/tap", trusted: true
-tap "wouterdebie/tap", trusted: { casks: ["davit"] }
 tap "yutat23/tap", trusted: true
 tap "zml/zml"
 # Command-line interface for SQLite
@@ -40,12 +34,14 @@ brew "m4"
 brew "autoconf"
 # Tool for generating GNU Standards-compliant Makefiles
 brew "automake"
+# General-purpose data compression with high compression ratio
+brew "xz"
+# Official Amazon AWS command-line interface
+brew "awscli"
 # Terminal bandwidth utilization tool
 brew "bandwhich"
 # Bourne-Again SHell, a UNIX command interpreter
 brew "bash"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@3"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # Garbage collector for C and C++
@@ -54,8 +50,6 @@ brew "bdw-gc"
 brew "bison"
 # Incredibly fast JavaScript runtime, bundler, test runner, and package manager
 brew "bun"
-# General-purpose data compression with high compression ratio
-brew "xz"
 # Versatile and fast Unicode/ASCII/ANSI graphics renderer
 brew "chafa"
 # Cross-platform make
@@ -126,8 +120,6 @@ brew "gops"
 brew "gping"
 # Command-line tool for generating regular expressions
 brew "grex"
-# Command-line interface for Hetzner Cloud
-brew "hcloud"
 # Kubernetes package manager
 brew "helm"
 # Command-line hex viewer
@@ -172,6 +164,8 @@ brew "macmon"
 brew "mactop"
 # Utility for directing compilation
 brew "make"
+# Polyglot runtime manager (asdf rust clone)
+brew "mise"
 # Simple tool to make locally trusted development certificates
 brew "mkcert"
 # Deep clean and optimize your Mac
@@ -182,6 +176,8 @@ brew "nelm"
 brew "oha"
 # Command-line Git information tool
 brew "onefetch"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@3"
 # Program to perform pattern matching on text
 brew "peg"
 # Monitor PostgreSQL processes
@@ -214,6 +210,8 @@ brew "qpdf"
 brew "quien"
 # Util like xargs + awk with pattern matching support
 brew "rargs"
+# Persistent key-value database, with built-in net interface
+brew "redis"
 # Command-line tool to batch rename files and directories
 brew "rnr"
 # Safe, concurrent, practical language
@@ -264,18 +262,14 @@ brew "blendle/blendle/kns"
 brew "dldash/core/docker-color-output"
 # LDAP CLI Explorer - Interactive terminal-based LDAP client with TUI
 brew "ericschmar/tap/moribito", trusted: true
-# Terraform
-brew "hashicorp/tap/terraform"
+# Container image builder for Dockerfiles, with no daemon
+brew "libracoder/kiri/kiri-forge", trusted: true
 # Real-time network diagnostics in your terminal — zero config, instant visibility
 brew "matthart1983/tap/netwatch", trusted: true
 # Terminal-based automated file organizer inspired by Hazel
 brew "ricardodantas/tap/hazelnut", trusted: true
 # kube-capacity provides an overview of the resource requests, limits, and utilization in a Kubernetes cluster
 brew "robscott/tap/kube-capacity"
-# Dynamic CLI + TUI for managing Claude Code MCP servers, plugins, and per-project overrides
-brew "robworks-code/tap/ccmcp", trusted: true
-# Agent orchestration, designed for Rex
-brew "scarce/taps/axel", trusted: true
 # This is a CLI tool to quickly create and manage Kubernetes clusters in Hetzner Cloud using the lightweight Kubernetes distribution k3s from Rancher.
 brew "vitobotta/tap/hetzner_k3s"
 # CLI/TUI for listing listening TCP/UDP ports
@@ -290,8 +284,12 @@ cask "alienator88-sentinel"
 cask "betterzip"
 # Compare files and folders
 cask "beyond-compare"
+# Privacy-focused web browser
+cask "brave-origin"
 # Native GUI for Homebrew casks
 cask "caskhub"
+# OpenAI's official ChatGPT desktop app
+cask "chatgpt"
 # Synchronisation and backup tool
 cask "chronosync"
 # Terminal-based AI coding assistant
@@ -304,21 +302,28 @@ cask "downie"
 cask "drawio"
 # Drag and drop file shelf
 cask "droppy"
+# Interface design and prototyping tool
+cask "figcraft"
 # Web browser
 cask "firefox"
+# Scribbled handwriting font with alternate letterforms
 cask "font-fuggles"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
+# Meslo LG patched with Nerd Fonts developer icons
 cask "font-meslo-lg-nerd-font"
-# Terminal emulator that uses platform-native UI and GPU acceleration
-cask "ghostty"
 # Free and open-source media player
 cask "iina"
 # Tool to optimise images to a smaller size
 cask "imageoptim"
 # Keyboard customiser
 cask "karabiner-elements"
+# End-to-end encryption software
+cask "keybase"
 # GUI replacement for the Java command-line utilities keytool and jarsigner
 cask "keystore-explorer"
+# Container runtime that runs Docker images in a Linux VM
+cask "kiri"
 # Host-based application firewall
 cask "little-snitch"
 # Screen recorder and editor for software demos
@@ -343,8 +348,10 @@ cask "peel"
 cask "pika"
 # Command-line shell and scripting language
 cask "powershell@preview"
-# Kubernetes and container management on the desktop
-cask "rancher"
+# Quick Look plugin for mobile apps and provisioning profiles
+cask "provisionql"
+# Terminal multiplexer with persistent sessions
+cask "rex-app"
 # Screen recorder and editor
 cask "screenkite"
 # Store SSH keys in the Secure Enclave
@@ -353,6 +360,8 @@ cask "secretive"
 cask "sloth"
 # Standalone cli for the Soulver calculation engine
 cask "soulver-cli"
+# Digital audio workstation
+cask "soundcraft"
 # Spam filtering extension for e-mail clients
 cask "spamsieve"
 # Native Spotify client
@@ -369,6 +378,8 @@ cask "suspicious-package"
 cask "synology-drive"
 # Quicklook extension for source files
 cask "syntax-highlight"
+# Native GUI tool for relational databases
+cask "tableplus"
 # Messaging app with a focus on speed and security
 cask "telegram"
 # Finder thumbnail provider for some .gcode, .bgcode and .3mf files
@@ -381,12 +392,18 @@ cask "transmission"
 cask "transmit"
 # Configurable document editor that supports Markdown
 cask "typora"
+# Vector editor
+cask "vectorcraft"
 # Virtualization tool
 cask "virtualbuddy@beta"
 # Open-source code editor
 cask "visual-studio-code"
 # Native desktop client for WhatsApp
 cask "whatsapp"
+# Small, fast, native launcher whose extensions are written by agents
+cask "pietz/wicket/wicket", trusted: true
+# Private, local meeting notes
+cask "frigadehq/yogurt/yogurt", trusted: true
 # OpenJDK distribution from Azul
 cask "zulu"
 vscode "alefragnani.numbered-bookmarks"
@@ -411,3 +428,4 @@ cargo "cgrc"
 cargo "iris-cli"
 cargo "openentropy-cli"
 cargo "oxvelte", source: "https://github.com/tolgaouz/oxvelte.git"
+npm "cf"
