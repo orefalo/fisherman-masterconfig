@@ -3,10 +3,8 @@ tap "alielsokary/tap", trusted: { casks: ["caskhub"] }
 tap "angristan/tap"
 tap "blendle/blendle", trusted: true
 tap "dldash/core", trusted: true
-tap "ericschmar/tap"
 tap "getanteon/tap", "https://github.com/getanteon/homebrew-tap.git", trusted: true
 tap "matlegault/lumae"
-tap "matthart1983/tap", trusted: true
 tap "mfkrause/tap"
 tap "mrrockysl/muro", "https://github.com/MrRockySL/homebrew-muro"
 tap "openemu-silicon/openemu-silicon", "https://github.com/OpenEmu-Silicon/homebrew-openemu-silicon"
@@ -15,7 +13,6 @@ tap "ricardodantas/tap"
 tap "robscott/tap", trusted: true
 tap "tuguidragos/tap", trusted: { casks: ["peel"] }
 tap "vitobotta/tap", trusted: true
-tap "yutat23/tap", trusted: true
 tap "zml/zml"
 # Command-line interface for SQLite
 brew "sqlite"
@@ -153,6 +150,8 @@ brew "libpq"
 brew "libusb"
 # Clone of ls with colorful output, file type icons, and more
 brew "lsd"
+# List listening TCP and UDP ports
+brew "lsoff"
 # Sudoless performance monitoring for Apple Silicon processors
 brew "macmon"
 # Apple Silicon Monitor Top written in Go Lang
@@ -165,8 +164,12 @@ brew "mise"
 brew "mkcert"
 # Deep clean and optimize your Mac
 brew "mole"
+# TUI for LDAP Viewing/Queries
+brew "moribito"
 # Kubernetes deployment tool that manages and deploys Helm Charts
 brew "nelm"
+# Cross-platform realtime network diagnostics TUI
+brew "netwatch"
 # HTTP load generator, inspired by rakyll/hey with tui animation
 brew "oha"
 # Command-line Git information tool
@@ -255,18 +258,12 @@ brew "yq"
 brew "blendle/blendle/kns"
 # This package allows to colorize docker output
 brew "dldash/core/docker-color-output"
-# LDAP CLI Explorer - Interactive terminal-based LDAP client with TUI
-brew "ericschmar/tap/moribito", trusted: true
-# Real-time network diagnostics in your terminal — zero config, instant visibility
-brew "matthart1983/tap/netwatch", trusted: true
 # Terminal-based automated file organizer inspired by Hazel
 brew "ricardodantas/tap/hazelnut", trusted: true
 # kube-capacity provides an overview of the resource requests, limits, and utilization in a Kubernetes cluster
 brew "robscott/tap/kube-capacity"
 # This is a CLI tool to quickly create and manage Kubernetes clusters in Hetzner Cloud using the lightweight Kubernetes distribution k3s from Rancher.
 brew "vitobotta/tap/hetzner_k3s", trusted: true
-# CLI/TUI for listing listening TCP/UDP ports
-brew "yutat23/tap/lsoff", trusted: true
 # ZML's high-performance, OpenAI-compatible LLM server
 brew "zml/zml/llmd", trusted: true
 # Application launcher and productivity software
