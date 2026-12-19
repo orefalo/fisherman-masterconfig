@@ -2,18 +2,15 @@ tap "1architect/macspace"
 tap "alielsokary/tap", trusted: { casks: ["caskhub"] }
 tap "angristan/tap"
 tap "blendle/blendle", trusted: true
-tap "crmne/tap"
 tap "dldash/core", trusted: true
 tap "ericschmar/tap"
-tap "frigadehq/yogurt"
 tap "getanteon/tap", "https://github.com/getanteon/homebrew-tap.git", trusted: true
-tap "lerboe/tap", "https://github.com/lerboe/homebrew-tap.git", trusted: true
-tap "libracoder/kiri"
 tap "matlegault/lumae"
 tap "matthart1983/tap", trusted: true
+tap "mfkrause/tap"
 tap "mrrockysl/muro", "https://github.com/MrRockySL/homebrew-muro"
+tap "openemu-silicon/openemu-silicon", "https://github.com/OpenEmu-Silicon/homebrew-openemu-silicon"
 tap "orneryd/nornicdb", trusted: { formulae: ["nornicdb"] }
-tap "pietz/wicket"
 tap "ricardodantas/tap"
 tap "robscott/tap", trusted: true
 tap "tuguidragos/tap", trusted: { casks: ["peel"] }
@@ -50,8 +47,6 @@ brew "bdw-gc"
 brew "bison"
 # Incredibly fast JavaScript runtime, bundler, test runner, and package manager
 brew "bun"
-# Versatile and fast Unicode/ASCII/ANSI graphics renderer
-brew "chafa"
 # Cross-platform make
 brew "cmake"
 # Create and run Linux containers using lightweight virtual machines
@@ -262,8 +257,6 @@ brew "blendle/blendle/kns"
 brew "dldash/core/docker-color-output"
 # LDAP CLI Explorer - Interactive terminal-based LDAP client with TUI
 brew "ericschmar/tap/moribito", trusted: true
-# Container image builder for Dockerfiles, with no daemon
-brew "libracoder/kiri/kiri-forge", trusted: true
 # Real-time network diagnostics in your terminal — zero config, instant visibility
 brew "matthart1983/tap/netwatch", trusted: true
 # Terminal-based automated file organizer inspired by Hazel
@@ -271,7 +264,7 @@ brew "ricardodantas/tap/hazelnut", trusted: true
 # kube-capacity provides an overview of the resource requests, limits, and utilization in a Kubernetes cluster
 brew "robscott/tap/kube-capacity"
 # This is a CLI tool to quickly create and manage Kubernetes clusters in Hetzner Cloud using the lightweight Kubernetes distribution k3s from Rancher.
-brew "vitobotta/tap/hetzner_k3s"
+brew "vitobotta/tap/hetzner_k3s", trusted: true
 # CLI/TUI for listing listening TCP/UDP ports
 brew "yutat23/tap/lsoff", trusted: true
 # ZML's high-performance, OpenAI-compatible LLM server
@@ -284,6 +277,8 @@ cask "alienator88-sentinel"
 cask "betterzip"
 # Compare files and folders
 cask "beyond-compare"
+# 3D creation suite
+cask "blender"
 # Privacy-focused web browser
 cask "brave-origin"
 # Native GUI for Homebrew casks
@@ -294,6 +289,8 @@ cask "chatgpt"
 cask "chronosync"
 # Terminal-based AI coding assistant
 cask "claude-code"
+# Automatically converts files when their extension is changed
+cask "mfkrause/tap/consul", trusted: true
 # GUI for Apple's container CLI
 cask "davit"
 # Downloads videos from different websites
@@ -312,6 +309,8 @@ cask "font-fuggles"
 cask "font-jetbrains-mono-nerd-font"
 # Meslo LG patched with Nerd Fonts developer icons
 cask "font-meslo-lg-nerd-font"
+# Set of tools to manage resources and applications hosted on Google Cloud
+cask "gcloud-cli"
 # Free and open-source media player
 cask "iina"
 # Tool to optimise images to a smaller size
@@ -326,6 +325,8 @@ cask "keystore-explorer"
 cask "kiri"
 # Host-based application firewall
 cask "little-snitch"
+# Open-source cross-platform alternative to AirDrop
+cask "localsend"
 # Screen recorder and editor for software demos
 cask "matlegault/lumae/lumae", trusted: true
 # System Data and Apple Intelligence cleaner
@@ -338,8 +339,8 @@ cask "macusb"
 cask "mrrockysl/muro/muro", trusted: true
 # Network information and diagnostics utility
 cask "neo-network-utility"
-# Light-weight native SoundCloud app
-cask "lerboe/tap/nuage", trusted: true
+# Native Apple Silicon port of the OpenEmu multi-system emulator
+cask "openemu-silicon/openemu-silicon/openemu-silicon", trusted: true
 # PDF reader, editor and annotator
 cask "pdf-expert"
 # App uninstaller and disk space cleaner
@@ -364,8 +365,6 @@ cask "soulver-cli"
 cask "soundcraft"
 # Spam filtering extension for e-mail clients
 cask "spamsieve"
-# Native Spotify client
-cask "crmne/tap/spotifast", trusted: true
 # Music streaming service
 cask "spotify"
 # Video game digital distribution service
@@ -380,8 +379,6 @@ cask "synology-drive"
 cask "syntax-highlight"
 # Native GUI tool for relational databases
 cask "tableplus"
-# Messaging app with a focus on speed and security
-cask "telegram"
 # Finder thumbnail provider for some .gcode, .bgcode and .3mf files
 cask "thumbhost3mf"
 # Automatic time-tracking application
@@ -400,10 +397,6 @@ cask "virtualbuddy@beta"
 cask "visual-studio-code"
 # Native desktop client for WhatsApp
 cask "whatsapp"
-# Small, fast, native launcher whose extensions are written by agents
-cask "pietz/wicket/wicket", trusted: true
-# Private, local meeting notes
-cask "frigadehq/yogurt/yogurt", trusted: true
 # OpenJDK distribution from Azul
 cask "zulu"
 vscode "alefragnani.numbered-bookmarks"
@@ -428,4 +421,5 @@ cargo "cgrc"
 cargo "iris-cli"
 cargo "openentropy-cli"
 cargo "oxvelte", source: "https://github.com/tolgaouz/oxvelte.git"
+cargo "ram-cli"
 npm "cf"
